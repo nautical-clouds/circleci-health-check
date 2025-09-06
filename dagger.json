@@ -1,0 +1,14 @@
+{
+  "name": "basics",
+  "engineVersion": "v0.18.17",
+  "sdk": {
+    "source": "go"
+  },
+  "dependencies": [
+    {
+      "name": "docker",
+      "source": "docker"
+    }
+  ],
+  "source": ".dagger"
+}

@@ -1,0 +1,11 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile*
+README.md
+tmp/
+*.log
+coverage.out
+.env*
+*.test
+*.prof
